@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Hyacintha.</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav gap-2">
+          <li class="nav-item"><a class="nav-link" href="#hero">home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About Me</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">My Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">My Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact Me</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header id="hero" class="hero-section d-flex align-items-center">
+    <div class="container">
+      <div class="row align-items-center gy-4">
+        <div class="col-12 col-md-5 text-center">
+          <img src="c:\Users\user\Pictures\DCIM\1770543316488.jpg" alt="Foto Profil Hyacintha" class="img-fluid  hero-img shadow">
+        </div>
+        <div class="col-12 col-md-7 text-center text-md-start">
+          <span class="badge bg-primary-subtle text-primary mb-2 px-3 py-2">Siswi Kelas IX-D • SMPII Al Abidin Boyolali</span>
+          <h1 class="display-5 fw-bold mb-3">Halo, Saya <span class="text-primary">Hyacintha Aminah Syafa Zerlina</span></h1>
+          <p class="lead text-secondary mb-4">
+            Pelajar yang antusias di bidang Pengembangan Web, Desain Grafis, dan Proyek Mikrokontroler (Arduino).
+          </p>
+          <div class="d-flex gap-3 justify-content-center justify-content-md-start">
+            <a href="#projects" class="btn btn-primary btn-lg px-4 custom-btn">Lihat Karya Saya</a>
+            <a href="#contact" class="btn btn-outline-primary btn-lg px-4 custom-btn">Hubungi Saya</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+  <section id="skills" class="section-padding bg-light">
+    <div class="container">
+      <h2 class="section-title text-center fw-bold mb-5">My Skills</h2>
+      <div class="row g-4">
+        
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card h-100 border-0 shadow-sm skill-card text-center p-3">
+            <div class="card-body">
+              <h5 class="card-title fw-bold text-primary">HTML5 & CSS3</h5>
+              <p class="card-text text-muted small">Membangun struktur halaman web semantik serta mengatur tata letak responsif dengan Flexbox dan Grid.</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card h-100 border-0 shadow-sm skill-card text-center p-3">
+            <div class="card-body">
+              <h5 class="card-title fw-bold text-primary">Bootstrap 5</h5>
+              <p class="card-text text-muted small">Memanfaatkan sistem grid responsif, komponen Navbar, Form, dan Modal untuk mempercepat pembuatan web.</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card h-100 border-0 shadow-sm skill-card text-center p-3">
+            <div class="card-body">
+              <h5 class="card-title fw-bold text-primary">Desain Grafis</h5>
+              <p class="card-text text-muted small">Membuat desain presentasi, poster, dan kemasan produk bergaya minimalis geometris menggunakan Canva.</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card h-100 border-0 shadow-sm skill-card text-center p-3">
+            <div class="card-body">
+              <h5 class="card-title fw-bold text-primary">Arduino & IoT Dasar</h5>
+              <p class="card-text text-muted small">Merangkai proyek elektronika dasar menggunakan sensor ultrasonik (HC-SR04) dan modul Bluetooth (HC-05).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section-padding bg-white">
+    <div class="container">
+      <h2 class="section-title text-center fw-bold mb-5">My Projects</h2>
+      <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 border-0 shadow-sm project-card">
+            <img src="https://i.pinimg.com/736x/a0/60/b4/a060b487a044b7b84ae514b7476dd42f.jpg" class="card-img-top img-fluid" alt="Website Portofolio Pribadi">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title fw-bold">Website Portofolio Responsif</h5>
+              <p class="card-text text-muted small flex-grow-1">
+                Website profil pribadi satu halaman yang dibangun menggunakan HTML5, CSS3 eksternal, dan framework Bootstrap 5.
+              </p>
+              <button type="button" class="btn btn-outline-primary btn-sm mt-2" data-bs-toggle="modal" data-bs-target="#modalProyek1">
+                Detail Proyek
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 border-0 shadow-sm project-card">
+            <img src="https://i.pinimg.com/1200x/6e/2c/e0/6e2ce03d4219495558e226107c26e3d9.jpg" class="card-img-top img-fluid" alt="Desain Kemasan & Poster Minimalis">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title fw-bold">Desain Visual & Kemasan</h5>
+              <p class="card-text text-muted small flex-grow-1">
+                Kumpulan desain label kemasan makanan dan slide presentasi bertema geometris biru-putih yang dibuat di Canva.
+              </p>
+              <button type="button" class="btn btn-outline-primary btn-sm mt-2" data-bs-toggle="modal" data-bs-target="#modalProyek2">
+                Detail Proyek
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 border-0 shadow-sm project-card">
+            <img src="https://i.pinimg.com/736x/16/ba/a3/16baa3879569a0335415992f22350ab0.jpg" class="card-img-top img-fluid" alt="Desain Kemasan & Poster Minimalis">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title fw-bold">Prototipe Sensor Jarak Arduino</h5>
+              <p class="card-text text-muted small flex-grow-1">
+                 Eksperimen rangkaian mikrokontroler Arduino menggunakan sensor ultrasonik HC-SR04 untuk mendeteksi objek.
+              </p>
+              <button type="button" class="btn btn-outline-primary btn-sm mt-2" data-bs-toggle="modal" data-bs-target="#modalProyek2">
+                Detail Proyek
+              </button>
+            </div>
+          </div>
+        </div>
+
+        
+      </div>
+    </div>
+
+
+  <div class="modal fade" id="modalProyek1" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold">Website Portofolio Responsif</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          Proyek Ujian Praktik ICT Kelas IX. Website ini menerapkan CSS Box Model, Flexbox, Media Query, serta komponen Bootstrap 5 seperti Navbar, Grid System, Form, dan Modal agar nyaman diakses di laptop maupun smartphone.
+        </div>
+      </div>
+    </div>
+  </div>
+  
+<div class="modal fade" id="modalProyek2" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title fw-bold">Desain Visual & Kemasan</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        Eksplorasi desain grafis untuk tugas sekolah dan proyek kreatif, berfokus pada keterbacaan tipografi, palet warna minimalis, dan tata letak elemen geometris.
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modalProyek3" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title fw-bold">Prototipe Sensor Jarak Arduino</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        Prototipe sensor jarak berbasis Arduino memadukan mikrokontroler, sensor (seperti ultrasonik, inframerah, atau laser), dan indikator keluaran untuk mendeteksi objek secara real-time.
+      </div>
+    </div>
+  </div>
+</div>
+
+<section id="contact" class="section-padding bg-light py-5">
+  <div class="container">
+    <h2 class="section-title text-center fw-bold mb-4">Contact Me</h2>
+    <div class="row justify-content-center">
+      <div class="col-12 col-md-6">
+        <form class="card border-0 shadow-sm p-4">
+          <div class="mb-3">
+            <input type="text" class="form-control" placeholder="Nama Lengkap" required>
+          </div>
+          <div class="mb-3">
+            <input type="email" class="form-control" placeholder="Email" required>
+          </div>
+          <div class="mb-3">
+            <textarea class="form-control" name="Address" rows="4" placeholder="Tulis pesan atau alasanmu..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary w-100">Kirim Pesan</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+
+    <footer class="bg-primary text-white text-center py-4">
+        <div class="container">
+            <p class="mb-1 fw-medium text-white">My Portfolio</p>
+            <p class="mb-0 text-white small">&copy; Hyacintha Aminah Syafa Zerlina <br>
+             2026 | ig:@hycth8amnh.</p>
+        </div>
+    </footer>
+</body>
+</html>
